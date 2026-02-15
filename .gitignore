@@ -1,0 +1,13 @@
+.env
+AGENTS.md
+
+# Uploads (garder la config)
+uploads/*
+!uploads/.htaccess
+!uploads/.gitkeep
+
+backups/*
+
+# Documentation interne (non publique)
+SCENARIOS.md
+TUTORIEL.md
